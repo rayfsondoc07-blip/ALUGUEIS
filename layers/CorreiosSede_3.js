@@ -1,0 +1,1 @@
+var json_CorreiosSede_3 = {"type":"FeatureCollection","name":"CorreiosSede_3","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":null,"id_":"Correios Sede"},"geometry":{"type":"Point","coordinates":[-60.671098372203581,2.820942096145105]}}]}
